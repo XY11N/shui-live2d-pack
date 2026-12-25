@@ -1,13 +1,9 @@
 {
   "schema": 1,
-  "name": "Shui Sailor v2 Pack",
-  "description": "Custom Live2D rig pack for Shui (sailor uniform v2)",
   "characters": [
     {
       "id": "shui",
-      "name": "Shui",
-      "rig": "./shui-sailor-v2-rig.json",
-      "avatar": "./characters/shui/parts/face_base.png"
+      "pack": "characters/shui/pack.json"
     }
   ]
 }

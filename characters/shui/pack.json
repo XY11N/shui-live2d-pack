@@ -1,0 +1,8 @@
+{
+  "id": "shui",
+  "name": "Shui",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": "avatar.png",
+  "order": 100
+}
